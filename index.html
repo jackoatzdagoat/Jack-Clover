@@ -1,68 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Hidden Records | Black Clover</title>
-
-    <link rel="stylesheet" href="style.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden Records | Jack Clover</title>
+<link rel="stylesheet" href="style.css">
 <script src="data/lore.js" defer></script>
+<script src="data/journey.js" defer></script>
+<script src="data/borders.js" defer></script>
 <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <header>
-        <h1>HIDDEN RECORDS</h1>
-        <p>The Forgotten History of Black Clover</p>
-    </header>
-
-    <main>
-        <section class="welcome">
-            <h2>Enter the Archives</h2>
-            <p>
-                Discover the forgotten civilizations,
-                bloodlines, devils, and events that
-                shaped the world of Black Clover.
-            </p>
-        </section>
-
-        <section class="categories">
-            <h2>Choose Your Path</h2>
-
-            <div class="category-grid">
-                <button class="category-card" data-category="characters">
-                    Characters
-                </button>
-
-                <button class="category-card" data-category="lands">
-                    Lands
-                </button>
-
-                <button class="category-card" data-category="events">
-                    Events
-                </button>
-
-                <button class="category-card" data-category="devils">
-                    Devils
-                </button>
-
-                <button class="category-card" data-category="devil-hosts">
-                    Devil Hosts
-                </button>
-            </div>
-        </section>
-
-        <section id="archive-content" aria-live="polite"></section>
-    </main>
-
-    <footer>
-        <p>Hidden Records | A Black Clover Fan Project</p>
-    </footer>
-
+<header class="site-header">
+  <button id="home" class="brand">HIDDEN RECORDS <span>JACK CLOVER</span></button>
+  <div class="header-actions"><button id="motion" class="quiet-button" aria-pressed="false">Effects: on</button><button id="achievement-top" class="quiet-button"><span id="xp">0</span> XP · Achievements</button></div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><div class="eyebrow">THE TZAPHON APOCRYPHA</div>
+      <h1>The world<br>heaven <em>forgot.</em></h1>
+      <p>Discover the forgotten civilizations, bloodlines and devils that shaped the world of Black Clover. Earn each revelation.</p>
+      <button id="start" class="primary-button">Open the first record <span aria-hidden="true">→</span></button>
+      <a href="#categories" class="text-link">Explore the archives</a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="seal-orbit"></div><div class="seal-inner"></div><div class="stone"><div></div></div><span class="seal-caption">THE ORIGINAL STONE</span></div>
+  </section>
+  <section class="progress-strip" aria-label="Journey progress"><div><strong id="progress-label">0 of 5 records mastered</strong><small id="progress-sub">The northern records await.</small></div><progress id="journey-progress" value="0" max="5"></progress><button id="continue" class="quiet-button">Continue journey →</button></section>
+  <section class="categories" id="categories">
+    <div class="section-heading"><h2>Explore the archives</h2><span>Choose a path</span></div>
+    <div class="category-grid">
+      <button class="category-card" data-category="characters"><span class="category-symbol">♜</span><strong>Characters</strong><small>Bloodlines &amp; identities</small></button>
+      <button class="category-card" data-category="lands"><span class="category-symbol">◇</span><strong>Lands</strong><small>The four kingdoms &amp; beyond</small></button>
+      <button class="category-card" data-category="events"><span class="category-symbol">⌛</span><strong>Events</strong><small>The forgotten chronology</small></button>
+      <button class="category-card devil-card" data-category="devils"><span class="category-symbol">✧</span><strong>Devils</strong><small id="devil-caption">Sealed · Master the records</small></button>
+      <button class="category-card" data-category="devil-hosts"><span class="category-symbol">⛓</span><strong>Devil Hosts</strong><small>Contracts &amp; forbidden power</small></button>
+    </div>
+  </section>
+  <section id="archive-content" aria-label="Archive content"></section>
+</main>
+<footer>Hidden Records · An unofficial Black Clover fan project <span>Jack Clover lore is distinct from manga canon.</span></footer>
 </body>
 </html>
